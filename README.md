@@ -1,0 +1,2 @@
+# periodic-ribbon
+This is a very basic obsidian plugin, I like using the great [obsidian-periodic-notes](https://github.com/liamcain/obsidian-periodic-notes) plugin by Liam Cain, but have always found it a tad annoying that the only way to autogenerate them is with the command prompt, not an issue on my computer, but since i've been using my phone more, this makes it easier to use periodic notes on there.
