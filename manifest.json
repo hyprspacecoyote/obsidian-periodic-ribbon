@@ -1,0 +1,9 @@
+{
+  "id": "periodic-ribbon",
+  "name": "Periodic Ribbon",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Ribbon buttons for Periodic Notes open-weekly/monthly/quarterly/yearly commands.",
+  "author": "Nick Graham",
+  "isDesktopOnly": false
+}
